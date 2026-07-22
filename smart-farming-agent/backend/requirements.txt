@@ -1,0 +1,25 @@
+# AI Smart Farming Agent — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# Async HTTP client (weather API calls)
+httpx==0.27.0
+
+# Data validation
+pydantic==2.7.1
+
+# IBM watsonx.ai SDK (optional — app works in demo mode without it)
+# Uncomment to enable full IBM Granite model responses:
+# ibm-watsonx-ai==1.0.8
+
+# Image processing (optional — for production vision pipeline)
+# Pillow==10.3.0
+
+# Environment variable loading
+python-dotenv==1.0.1
+
+# For multipart file uploads
+python-multipart==0.0.9
